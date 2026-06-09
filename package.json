@@ -1,0 +1,23 @@
+{
+  "name": "rules-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Projeto Vue de exemplo com AGENTS.md global + 2 rules escopadas em .agents/rules/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "pinia": "^2.2.2",
+    "vue": "^3.4.38"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2",
+    "vue-tsc": "^2.0.29"
+  }
+}
